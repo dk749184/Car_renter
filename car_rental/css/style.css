@@ -1,0 +1,121 @@
+/* ============================
+   Global Styles
+   ============================ */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ============================
+   Navbar
+   ============================ */
+.navbar-brand {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+}
+
+/* ============================
+   Auth Cards (Login / Register)
+   ============================ */
+.auth-card {
+    max-width: 480px;
+    margin: 40px auto;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.auth-card .card-header {
+    background: linear-gradient(135deg, #343a40, #495057);
+    color: #fff;
+    border-radius: 12px 12px 0 0;
+    padding: 1.2rem 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+/* ============================
+   Car Cards
+   ============================ */
+.car-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+}
+
+.car-card .card-header {
+    background: linear-gradient(135deg, #212529, #343a40);
+    color: #ffc107;
+    font-weight: 700;
+    border-radius: 12px 12px 0 0;
+}
+
+.car-card .badge-capacity {
+    background-color: #e9ecef;
+    color: #495057;
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+/* ============================
+   Hero Section
+   ============================ */
+.hero-section {
+    background: linear-gradient(135deg, #212529 0%, #343a40 100%);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.hero-section h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+.hero-section p {
+    font-size: 1.15rem;
+    color: #ced4da;
+}
+
+/* ============================
+   Tables
+   ============================ */
+.table thead {
+    background-color: #343a40;
+    color: #ffc107;
+}
+
+/* ============================
+   Alerts
+   ============================ */
+.alert {
+    border-radius: 8px;
+}
+
+/* ============================
+   Buttons
+   ============================ */
+.btn-warning {
+    font-weight: 600;
+}
+
+/* ============================
+   Page Titles
+   ============================ */
+.page-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #212529;
+    border-left: 4px solid #ffc107;
+    padding-left: 12px;
+    margin-bottom: 24px;
+}
